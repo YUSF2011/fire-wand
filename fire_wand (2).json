@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"F": "minecraft:fire_charge",
+		"B": "minecraft:blaze_rod",
+		"G": "minecraft:gold_ingot"
+	},
+	"pattern": [
+		"  F",
+		" B ",
+		"G  "
+	],
+	"result": {
+		"id": "firewand:fire_wand"
+	}
+}

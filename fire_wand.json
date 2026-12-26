@@ -1,0 +1,223 @@
+{
+	"model": {
+		"type": "minecraft:condition",
+		"property": "minecraft:using_item",
+		"on_true": {
+			"type": "minecraft:range_dispatch",
+			"property": "minecraft:use_duration",
+			"scale": 0.05,
+			"fallback": {
+				"type": "minecraft:composite",
+				"models": [
+					{
+						"type": "minecraft:model",
+						"model": "firewand:item/fire_wand_charging"
+					},
+					{
+						"type": "minecraft:special",
+						"base": "firewand:item/fire_wand_charging",
+						"model": {
+							"type": "firewand:wand_flame",
+							"charge": 0.15,
+							"flare": 0.0
+						}
+					}
+				]
+			},
+			"entries": [
+				{
+					"threshold": 0.25,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_charging"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_charging",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.35,
+									"flare": 0.0
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 0.5,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_charging"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_charging",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.55,
+									"flare": 0.0
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 0.75,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_charging"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_charging",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.75,
+									"flare": 0.0
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 1.0,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_charging"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_charging",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 1.0,
+									"flare": 0.0
+								}
+							}
+						]
+					}
+				}
+			]
+		},
+		"on_false": {
+			"type": "minecraft:range_dispatch",
+			"property": "minecraft:cooldown",
+			"fallback": {
+				"type": "minecraft:composite",
+				"models": [
+					{
+						"type": "minecraft:model",
+						"model": "firewand:item/fire_wand"
+					},
+					{
+						"type": "minecraft:special",
+						"base": "firewand:item/fire_wand",
+						"model": {
+							"type": "firewand:wand_flame",
+							"charge": 0.0,
+							"flare": 0.0
+						}
+					}
+				]
+			},
+			"entries": [
+				{
+					"threshold": 0.001,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": -0.5,
+									"flare": 0.0
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 0.55,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_cast_3"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_cast_3",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.0,
+									"flare": 1.0
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 0.7,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_cast_2"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_cast_2",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.2,
+									"flare": 0.66
+								}
+							}
+						]
+					}
+				},
+				{
+					"threshold": 0.85,
+					"model": {
+						"type": "minecraft:composite",
+						"models": [
+							{
+								"type": "minecraft:model",
+								"model": "firewand:item/fire_wand_cast_1"
+							},
+							{
+								"type": "minecraft:special",
+								"base": "firewand:item/fire_wand_cast_1",
+								"model": {
+									"type": "firewand:wand_flame",
+									"charge": 0.5,
+									"flare": 0.33
+								}
+							}
+						]
+					}
+				}
+			]
+		}
+	}
+}
